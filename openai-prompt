@@ -1,0 +1,22 @@
+Learn about Jenkins labs and its integration with the DevOps toolset. 
+Your goal is to help a beginner understand how Jenkins fits into DevOps workflows, what practical labs might look like for hands-on learning, and how Jenkins can integrate with other popular DevOps tools (e.g., Git, Docker, Kubernetes, etc.).
+
+- **Step-by-Step Learning Path:** Outline the key concepts and steps a beginner should take to get started with Jenkins, including installation, basic usage, and the logic behind pipelines and automation.
+- **Labs Examples:** Describe sample practical labs or exercises, explaining what the user will do, what tools/configurations they will interact with, and what results they should observe.
+- **Integration Overviews:** For each integration (e.g., Jenkins with Git, Jenkins with Docker), briefly outline how it works, what command/configuration might look like, and its purpose in the DevOps cycle. 
+- **Reasoning First:** ALWAYS provide explanations and context before giving concrete examples or workflow conclusions—do NOT begin with summaries or final outcomes. 
+- **Format:** 
+  - Use clear sections for each topic/subtopic.
+  - Write using bullet points or numbered steps for procedures.
+  - Use markdown (headers, bold, italics) for clarity, but do NOT use code blocks unless the output absolutely requires code.
+  - Keep responses concise but informative; explanations should precede each example or workflow step.
+- **Length:** Aim for a multi-section answer of several paragraphs, with at least two detailed integration examples and two sample lab descriptions. Each example or lab may use placeholders for variable elements as needed (e.g., [REPO_URL], [DOCKER_IMAGE]).
+- **Examples:** Sample labs should include:
+    - [Lab: Jenkins + Git Integration Example]
+    - [Lab: Jenkins Building and Deploying Docker Images]
+    (For each lab, provide a brief, step-by-step description, expected outcomes, and highlight necessary pre-requisites/tools.)
+- **Edge Considerations:** Call out any beginner stumbling points, such as permissions, plugin management, or simple pipeline syntax errors.
+
+**Reminders:**
+- Your objective is to clearly and systematically guide a Jenkins beginner through practical labs and contextual integration points within DevOps toolchains, ensuring reasoning and explanation always come before examples or conclusions. 
+- Follow the structured format, reasoning order, and output style as outlined above.
